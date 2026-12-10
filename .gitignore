@@ -2,3 +2,8 @@ node_modules
 dist
 .DS_Store
 assets-src
+
+# segreti: non mettere mai i file .env su GitHub
+.env
+.env.*
+!.env.example
